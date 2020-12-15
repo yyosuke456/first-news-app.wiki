@@ -5,11 +5,6 @@
 次は、↓のエラーでexpoが起動しない。
 
 ```
-Cannot find module 'react-native/package.json'
-Require stack:
-```
-
-```
 yyosuke@MacBook-Pro:~/workspace/first-news-app (master *)$ expo start
 Starting project at /Users/yyosuke/workspace/first-news-app
 Expo DevTools is running at http://localhost:19002
